@@ -3,7 +3,7 @@ requires = ["setuptools>=61.0", "wheel", ]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "secure-mcp-gateway"
+name = "iflow-mcp_enkryptai-secure-mcp-gateway"
 # Able to get these dynamically thanks to: https://setuptools-git-versioning.readthedocs.io/en/stable/runtime_version.html
 dynamic = ["version", "dependencies"]
 

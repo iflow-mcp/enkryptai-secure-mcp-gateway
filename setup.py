@@ -28,7 +28,7 @@ except FileNotFoundError:
     long_description = "See https://github.com/enkryptai/secure-mcp-gateway"
 
 setup(
-    name="secure-mcp-gateway",
+    name="iflow-mcp_enkryptai-secure-mcp-gateway",
     version=__version__,
     description="Enkrypt Secure MCP Gateway",
     long_description=long_description,
